@@ -5,5 +5,5 @@ services:
       - "80:80"
       - "443:443"
     environment:
-      PROXIED_HOST_IP: ${PROXIED_HOST_IP}
-    network_mode: bridge
+      PROXIED_HOST_IP: host.docker.internal
+    network_mode: !reset null
